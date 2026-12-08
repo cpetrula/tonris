@@ -159,7 +159,7 @@ const capabilityGroups = [
 </script>
 
 <template>
-  <div class="bg-[color:var(--criton-bg)] text-[color:var(--criton-text)] min-h-screen">
+  <div class="jcp-theme bg-[color:var(--criton-bg)] text-[color:var(--criton-text)] min-h-screen">
 
     <!-- Minimal Criton-branded header -->
     <header class="border-b border-[color:var(--criton-border)] bg-[color:var(--criton-bg)]">
@@ -205,7 +205,7 @@ const capabilityGroups = [
             <div class="flex items-center gap-5">
               <button
                 @click="togglePlay"
-                class="flex-shrink-0 w-14 h-14 rounded-full bg-gradient-to-br from-[#e6c565] to-[#d4af37] text-[#0a0a0b] flex items-center justify-center hover:scale-105 transition-transform"
+                class="flex-shrink-0 w-14 h-14 rounded-full jcp-play flex items-center justify-center hover:scale-105 transition-transform"
                 :aria-label="isPlaying ? 'Pause' : 'Play'"
               >
                 <i :class="['pi text-xl', isPlaying ? 'pi-pause' : 'pi-play']"></i>
@@ -214,7 +214,7 @@ const capabilityGroups = [
               <div class="flex-1">
                 <div class="h-1.5 rounded-full bg-[color:var(--criton-border)] overflow-hidden">
                   <div
-                    class="h-full bg-gradient-to-r from-[#d4af37] to-[#e6c565] transition-[width] duration-100"
+                    class="h-full jcp-progress transition-[width] duration-100"
                     :style="{ width: progressPct + '%' }"
                   ></div>
                 </div>
@@ -512,3 +512,34 @@ const capabilityGroups = [
 
   </div>
 </template>
+
+<style>
+/* JCPenney's own colors for this proposal (from jcpenney.com: red #E71324,
+   near-black #202020, slate #384048), so the page reads as made for them.
+   Scoped to this page; the rest of criton.ai keeps the Criton palette. */
+.jcp-theme {
+  --criton-bg: #ffffff;
+  --criton-surface: #f5f6f7;
+  --criton-surface-2: #eceef0;
+  --criton-border: #dfe2e5;
+  --criton-border-bright: #c4c9ce;
+  --criton-text: #202020;
+  --criton-text-muted: #384048;
+  --criton-text-dim: #6b737b;
+  --criton-gold: #e71324;
+  --criton-gold-bright: #e71324;
+}
+.jcp-theme .criton-accent { background: none; color: #e71324; }
+.jcp-theme .criton-hero-bg {
+  background-image:
+    radial-gradient(ellipse 70% 60% at 50% 0%, rgba(231, 19, 36, 0.06) 0%, transparent 60%),
+    radial-gradient(circle, rgba(56, 64, 72, 0.08) 1px, transparent 1px);
+}
+.jcp-theme .criton-card:hover { box-shadow: 0 20px 40px -24px rgba(32, 32, 32, 0.25); }
+.jcp-theme .criton-pill { background: rgba(231, 19, 36, 0.06); border-color: rgba(231, 19, 36, 0.3); }
+.jcp-theme .criton-pill::before { box-shadow: none; }
+.jcp-theme .criton-btn-primary { background: #e71324; color: #ffffff; border-color: #e71324; }
+.jcp-theme .criton-btn-primary:hover { background: #c80f1e; box-shadow: 0 12px 28px -10px rgba(231, 19, 36, 0.5); }
+.jcp-theme .jcp-play { background: #e71324; color: #ffffff; }
+.jcp-theme .jcp-progress { background: #e71324; }
+</style>
