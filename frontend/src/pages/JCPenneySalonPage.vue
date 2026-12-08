@@ -515,25 +515,26 @@ const capabilityGroups = [
 
 <style>
 /* JCPenney's own colors for this proposal (from jcpenney.com: red #E71324,
-   near-black #202020, slate #384048), so the page reads as made for them.
+   near-black #202020, slate #384048) on a warm cream ground, so the page reads as made for them.
    Scoped to this page; the rest of criton.ai keeps the Criton palette. */
 .jcp-theme {
-  --criton-bg: #ffffff;
-  --criton-surface: #f5f6f7;
-  --criton-surface-2: #eceef0;
-  --criton-border: #dfe2e5;
-  --criton-border-bright: #c4c9ce;
+  --criton-bg: #f7f1e6;
+  --criton-surface: #efe5d3;
+  --criton-surface-2: #e7dbc6;
+  --criton-border: #e0d3bc;
+  --criton-border-bright: #cdbd9f;
   --criton-text: #202020;
   --criton-text-muted: #384048;
-  --criton-text-dim: #6b737b;
+  --criton-text-dim: #6b6458;
   --criton-gold: #e71324;
   --criton-gold-bright: #e71324;
 }
+.jcp-theme .criton-card { background-color: #fffcf6; }
 .jcp-theme .criton-accent { background: none; color: #e71324; }
 .jcp-theme .criton-hero-bg {
   background-image:
     radial-gradient(ellipse 70% 60% at 50% 0%, rgba(231, 19, 36, 0.06) 0%, transparent 60%),
-    radial-gradient(circle, rgba(56, 64, 72, 0.08) 1px, transparent 1px);
+    radial-gradient(circle, rgba(56, 64, 72, 0.10) 1px, transparent 1px);
 }
 .jcp-theme .criton-card:hover { box-shadow: 0 20px 40px -24px rgba(32, 32, 32, 0.25); }
 .jcp-theme .criton-pill { background: rgba(231, 19, 36, 0.06); border-color: rgba(231, 19, 36, 0.3); }
