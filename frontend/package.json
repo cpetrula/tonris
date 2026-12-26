@@ -11,7 +11,7 @@
   "dependencies": {
     "@primevue/themes": "^4.5.0",
     "@stripe/stripe-js": "^8.6.0",
-    "axios": "^1.13.2",
+    "axios": "^1.22.0",
     "mixpanel-browser": "^2.74.0",
     "pinia": "^3.0.4",
     "primeicons": "^7.0.0",
